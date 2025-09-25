@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Aloqa — Maktab TV</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <a href="index.html">MAKTAB <span>TV</span></a>
+        </div>
+        <nav class="main-nav">
+          <a href="index.html" class="btn">Bosh sahifa</a>
+          <a href="videos.html" class="btn">Videolar</a>
+          <a href="news.html" class="btn">Yangiliklar</a>
+          <a href="library.html" class="btn">Kutubxona</a>
+          <a href="yutuqlar.html" class="btn">Yutuqlar</a>
+          <a href="talents.html" class="btn">Top o‘quvchilar</a>
+          <a href="contact.html" class="btn active">Aloqa</a>
+          <a
+            href="profile.html"
+            id="navProfile"
+            class="profile-icon"
+            title="Profil"
+            ><i class="fas fa-user-circle"></i
+          ></a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="contact-section">
+      <h2>Aloqa</h2>
+      <p class="intro">
+        Biz bilan bog‘lanishingiz uchun qulay aloqa kanallarini taqdim etamiz.
+        Taklif va fikrlaringizni mamnuniyat bilan kutib qolamiz ✨
+      </p>
+
+      <div class="contact-grid">
+        <!-- Forma -->
+        <div class="card form-card">
+          <h3>✍️ Taklif va fikrlar</h3>
+          <form>
+            <input type="text" placeholder="Ismingiz" required />
+            <input type="email" placeholder="Email (ixtiyoriy)" />
+            <textarea placeholder="Xabar..." required></textarea>
+            <button type="submit">
+              <i class="fas fa-paper-plane"></i> Yuborish
+            </button>
+          </form>
+        </div>
+
+        <!-- Biz haqimizda -->
+        <div class="card about-card">
+          <h3>Biz haqimizda</h3>
+          <p>
+            <b>MAKTAB TV</b> — bu nafaqat maktab hayotini yorituvchi sayt, balki
+            o‘quvchilar va o‘qituvchilar uchun bilim, ijod va iqtidorni namoyish
+            etadigan onlayn platformadir.
+          </p>
+          <p>
+            Bizning maqsadimiz — yoshlar o‘zining yutuqlari, qiziqishlari va
+            iqtidorlarini keng ommaga namoyish etishi uchun imkon yaratish,
+            hamda maktabdagi eng qiziqarli voqealarni hammaning ko‘z o‘ngiga
+            olib chiqishdir.
+          </p>
+          <p>Platformada siz quyidagilarni topasiz:</p>
+          <ul>
+            <li>
+              📺 O‘quvchilar tomonidan yaratilgan videolar va ko‘rsatuvlar
+            </li>
+            <li>📰 Maktab hayoti haqidagi yangiliklar</li>
+            <li>📚 Foydali kitoblar va materiallar to‘plami</li>
+            <li>🏆 Yutuqlar va iqtidorli o‘quvchilar haqida maxsus ruknlar</li>
+          </ul>
+          <p>Bizga qo‘shiling va maktab hayotini yanada qiziqarliroq qiling!</p>
+          <p>
+            <b>Email:</b> <a href="mailto:info@maktabtv.uz">info@maktabtv.uz</a
+            ><br />
+            <b>Telefon:</b> +998 (77) 202-47-60<br />
+            <b>Manzil:</b> Xorazm viloyati Yangibozor tumani 15-maktab <br />
+            <b>Asoschi:</b> Karimboyev Nurmuhammad
+          </p>
+        </div>
+
+        <!-- Ijtimoiy tarmoqlar -->
+        <div class="card social-card">
+          <h3>🌐 Ijtimoiy tarmoqlar</h3>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-telegram"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- FAQ -->
+        <div class="card faq-card">
+          <h3>❓ Ko‘p beriladigan savollar</h3>
+          <details>
+            <summary>📌 Videoni qanday yuborish mumkin?</summary>
+            <p>Siz videoni <b>“Yuklash”</b> bo‘limidan yuborishingiz mumkin.</p>
+          </details>
+          <details>
+            <summary>📌 Kutubxonadan qanday foydalaniladi?</summary>
+            <p>
+              Kutubxona sahifasiga kirib, kerakli kitob yoki hujjatni onlayn
+              o‘qishingiz mumkin.
+            </p>
+          </details>
+          <details>
+            <summary>📌 Aloqa uchun yana qanday yo‘llar mavjud?</summary>
+            <p>Email va telefon orqali bog‘lanishingiz mumkin.</p>
+          </details>
+        </div>
+      </div>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

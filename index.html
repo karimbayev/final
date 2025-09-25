@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta charset="utf-8" />
+    <title>Maktab TV — Bosh sahifa</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- LOADER (one-time) -->
+    <div id="loader">
+      <h1 class="loader-title">
+        <span>M</span><span>A</span><span>K</span><span>T</span><span>A</span
+        ><span>B</span>
+        <span>&nbsp;</span>
+        <span>T</span><span>V</span>
+      </h1>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <!-- Logo -->
+        <div class="logo">
+          <a href="index.html">MAKTAB <span>TV</span></a>
+        </div>
+
+        <!-- Asosiy menyu (faqat kompyuter uchun) -->
+        <nav class="main-nav" id="navMain">
+          <a href="index.html" class="btn">Bosh sahifa</a>
+          <a href="videos.html" class="btn">Videolar</a>
+          <a href="news.html" class="btn">Yangiliklar</a>
+          <a href="library.html" class="btn">Kutubxona</a>
+          <a href="yutuqlar.html" class="btn">Yutuqlar</a>
+          <a href="talents.html" class="btn">Top o‘quvchilar</a>
+          <a href="contact.html" class="btn">Aloqa</a>
+          <a
+            href="profile.html"
+            id="navProfile"
+            class="profile-icon"
+            title="Profil"
+          >
+            <i class="fas fa-user-circle"></i>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO with parallax background -->
+    <main>
+      <section class="hero-parallax" id="hero">
+        <div class="hero-overlay">
+          <div class="container hero-content">
+            <div class="hero-left">
+              <h1 class="hero-title">MAKTAB <span>TV</span></h1>
+              <div class="typing-wrap">
+                <span id="typing" class="typing"></span>
+              </div>
+              <p class="hero-desc">
+                Maktab TV - maktab hayoti, videolar, yangiliklar va elektron
+                kutubxona — barchasi bir joyda.
+              </p>
+              <div class="hero-btns">
+                <a href="yutuqlar.html" class="btn primary">Yutuqlar</a>
+                <a href="videos.html" class="btn outline">Videolar</a>
+                <a href="news.html" class="btn outline">Yangiliklar</a>
+              </div>
+            </div>
+            <div class="hero-right">
+              <div class="card preview-card">
+                <h4>Tezkor e'lon</h4>
+                <div id="ticker" class="ticker">
+                  Demo e'lon: Maktab TV ishga tushdi!
+                </div>
+              </div>
+              <div class="card preview-card">
+                <h4>So‘nggi videolar</h4>
+                <div id="homeVideos" class="media-grid"></div>
+              </div>
+              <div class="card preview-card">
+                <h4>So‘nggi yangiliklar</h4>
+                <div id="homeNews" class="media-grid"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container features">
+        <div class="grid-3">
+          <div class="card feature">
+            <i class="fas fa-bullhorn fa-2x"></i>
+            <h3>Yangiliklar</h3>
+            <p class="muted">Maktab yangiliklari, e'lonlar.</p>
+          </div>
+          <div class="card feature">
+            <i class="fas fa-video fa-2x"></i>
+            <h3>Videolar</h3>
+            <p class="muted">Reportajlar, darsliklar va tadbirlar.</p>
+          </div>
+          <div class="card feature">
+            <i class="fas fa-book fa-2x"></i>
+            <h3>Kutubxona</h3>
+            <p class="muted">Elektron kitoblar va qo'llanmalar.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> — Maktab TV</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script src="menu.js"></script>
+  </body>
+</html>

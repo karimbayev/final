@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Profil — Maktab TV</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <a href="index.html">MAKTAB <span>TV</span></a>
+        </div>
+        <nav class="main-nav">
+          <a href="index.html" class="btn">Bosh sahifa</a>
+          <a href="profile.html" class="btn active">Profil</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container" style="padding: 36px 0">
+      <h1>👤 Profil</h1>
+      <div id="loginBox" class="card">
+        <p>
+          Profilni ko‘rish uchun <a href="login.html">kiring</a> yoki
+          <a href="register.html">ro‘yxatdan o‘ting</a>.
+        </p>
+      </div>
+      <div id="profileBox" class="card hidden"></div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> — Maktab TV</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

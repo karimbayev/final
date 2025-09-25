@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+
+    <meta charset="utf-8" />
+
+    <title>Yangiliklar — Maktab TV</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <a href="index.html">MAKTAB <span>TV</span></a>
+        </div>
+        <nav class="main-nav">
+          <a href="index.html" class="btn">Bosh sahifa</a>
+          <a href="videos.html" class="btn">Videolar</a>
+          <a href="news.html" class="btn active">Yangiliklar</a>
+          <a href="library.html" class="btn">Kutubxona</a>
+          <a href="yutuqlar.html" class="btn">Yutuqlar</a>
+          <a href="talents.html" class="btn">Top o‘quvchilar</a>
+          <a href="contact.html" class="btn">Aloqa</a>
+          <a href="profile.html" id="navProfile" class="profile-icon"
+            ><i class="fas fa-user-circle"></i
+          ></a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container" style="padding: 36px 0">
+      <h1>📰 Yangiliklar</h1>
+      <p class="muted">
+        Maktab Hayotidagi barcha yangiliklarni shu yerdan topishingiz mumkin!
+      </p>
+
+      <div class="news-form">
+        <h2>📝 Yangilik qo‘shish</h2>
+        <form>
+          <input type="text" placeholder="Sarlavha" required />
+          <textarea rows="4" placeholder="Matn" required></textarea>
+          <input type="url" placeholder="Rasm URL (ixtiyoriy)" />
+          <button type="submit">Qo‘shish</button>
+        </form>
+      </div>
+
+      <h1>📰 So‘nggi yangiliklar</h1>
+
+      <div class="news-grid">
+        <article class="news-card">
+          <img src="images/bilimlar-kuni.jpg" alt="Bilimlar kuni" />
+          <div class="news-content">
+            <h3>🎉 Bilimlar kuni bayrami</h3>
+            <p>
+              1-sentabr kuni maktabimizda katta bayram tadbiri o‘tkazildi.
+              O‘quvchilar she’rlar o‘qib, qo‘shiqlar kuylashdi va mehmonlarga
+              chiqish qilishdi.
+            </p>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <img src="images/sport.jpg" alt="Sport musobaqalari" />
+          <div class="news-content">
+            <h3>⚽ Sport musobaqalaridagi g‘alaba</h3>
+            <p>
+              Maktabimiz futbol jamoasi shahar chempionatida birinchi o‘rinni
+              oldi. Jamoamiz qat’iyat va jipslikni namoyon qildi.
+            </p>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <img src="images/fan-olimpiada.jpg" alt="Fan olimpiadasi" />
+          <div class="news-content">
+            <h3>📚 Fan olimpiadasidagi muvaffaqiyatlar</h3>
+            <p>
+              Matematika va fizika fanlari bo‘yicha respublika olimpiadasida
+              o‘quvchilarimiz faxrli o‘rinlarni egallashdi.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <div id="newsList" class="media-grid" style="margin-top: 18px"></div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> — Maktab TV</p>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

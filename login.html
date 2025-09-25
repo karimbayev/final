@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+
+    <meta charset="utf-8" />
+
+    <title>Kirish — Maktab TV</title>
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <a href="index.html">MAKTAB <span>TV</span></a>
+        </div>
+        <nav class="main-nav">
+          <a href="index.html" class="btn">Bosh sahifa</a>
+          <a href="login.html" class="btn active">Kirish</a>
+          <a href="register.html" class="btn">Ro‘yxatdan o‘tish</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="auth-page">
+      <div class="card auth-card">
+        <h2>Kirish</h2>
+        <form id="loginFormPage">
+          <input
+            type="text"
+            id="loginUser"
+            placeholder="Email yoki foydalanuvchi nomi"
+            required
+          />
+          <input type="password" id="loginPass" placeholder="Parol" required />
+          <button type="submit" class="btn primary">Kirish</button>
+        </form>
+        <p class="muted" style="margin-top: 12px">
+          Hisobingiz yo‘qmi? <a href="register.html">Ro‘yxatdan o‘ting</a>
+        </p>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> — Maktab TV</p>
+      </div>
+    </footer>
+
+    <script src="menu.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

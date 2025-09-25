@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ro‘yxatdan o‘tish — Maktab TV</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <a href="index.html">MAKTAB <span>TV</span></a>
+        </div>
+        <nav class="main-nav">
+          <a href="index.html" class="btn">Bosh sahifa</a>
+          <a href="login.html" class="btn">Kirish</a>
+          <a href="register.html" class="btn active">Ro‘yxatdan o‘tish</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="auth-page">
+      <div class="card auth-card">
+        <h2>Ro‘yxatdan o‘tish</h2>
+        <form id="registerForm">
+          <input type="text" id="regName" placeholder="Ism" required />
+          <input type="email" id="regEmail" placeholder="Email" required />
+          <input type="password" id="regPass" placeholder="Parol" required />
+          <input
+            type="password"
+            id="regPass2"
+            placeholder="Parolni tasdiqlash"
+            required
+          />
+          <button type="submit" class="btn primary">Ro‘yxatdan o‘tish</button>
+        </form>
+        <p class="muted" style="margin-top: 12px">
+          Hisobingiz bormi? <a href="login.html">Kirish</a>
+        </p>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> — Maktab TV</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

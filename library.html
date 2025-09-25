@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+
+    <meta charset="utf-8" />
+
+    <title>Kutubxona — Maktab TV</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <a href="index.html">MAKTAB <span>TV</span></a>
+        </div>
+        <nav class="main-nav">
+          <a href="index.html" class="btn">Bosh sahifa</a>
+          <a href="videos.html" class="btn">Videolar</a>
+          <a href="news.html" class="btn">Yangiliklar</a>
+          <a href="library.html" class="btn active">Kutubxona</a>
+          <a href="yutuqlar.html" class="btn">Yutuqlar</a>
+          <a href="talents.html" class="btn">Top o‘quvchilar</a>
+          <a href="contact.html" class="btn">Aloqa</a>
+          <a href="profile.html" id="navProfile" class="profile-icon"
+            ><i class="fas fa-user-circle"></i
+          ></a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container" style="padding: 36px 0">
+      <h1>📚 Kutubxona</h1>
+      <p class="muted">
+        BU YERDA SIZ UCHUN KERAKLI BO'LGAN KITOBLARNI BARCHASINI TOPISHINGIZ
+        MUMKIN!
+      </p>
+      <div class="card" style="margin-top: 12px">
+        <input id="bookSearch" placeholder="Qidirish (nom yoki havola)" />
+      </div>
+
+      <div id="bookFormBox" class="card hidden">
+        <h3>Kitob qo‘shish</h3>
+        <form id="bookForm">
+          <input id="bookTitle" placeholder="Kitob nomi" required />
+          <input
+            id="bookLink"
+            placeholder="Havola yoki PDF linki (ixtiyoriy)"
+          />
+          <button class="btn primary" type="submit">Qo‘shish</button>
+        </form>
+      </div>
+
+      <h2>Maktab kutubxonasi</h2>
+
+      <p>
+        Maktabimiz kutubxonasi – bilim maskani. Unda o‘quvchilar va
+        o‘qituvchilar uchun zarur bo‘lgan badiiy, ilmiy-ommabop va darslik
+        kitoblari mavjud. Hozirda kutubxonamiz fondida 12 mingdan ortiq kitob
+        saqlanadi.
+      </p>
+
+      <h3>Asosiy imkoniyatlar:</h3>
+      <ul>
+        <li>Badiiy adabiyotlar – o‘zbek va jahon adabiyoti durdonalari</li>
+        <li>
+          Ilmiy va ma’rifiy kitoblar – ensiklopediyalar, lug‘atlar, qo‘llanmalar
+        </li>
+        <li>Elektron kutubxona – zamonaviy o‘quv resurslari</li>
+        <li>
+          Kitobxonlik tadbirlari – muntazam ravishda kitobxonlik haftaliklari
+          tashkil etiladi
+        </li>
+      </ul>
+
+      <div id="bookList" class="media-grid" style="margin-top: 18px"></div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> — Maktab TV</p>
+      </div>
+    </footer>
+
+    <script src="menu.js"></script>
+
+    <script src="app.js"></script>
+  </body>
+</html>
